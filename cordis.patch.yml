@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-frost-composer
+      name: '@local/dsh-frost-composer'
