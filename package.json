@@ -5,6 +5,14 @@
   "type": "module",
   "description": "雪落霜生（Frostfall）— 一场会随上下文占用和你的输入而变化的 DSH 输入框积雪、霜花与飘雪。",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yishang1234/dsh-frostfall.git"
+  },
+  "homepage": "https://github.com/yishang1234/dsh-frostfall#readme",
+  "bugs": {
+    "url": "https://github.com/yishang1234/dsh-frostfall/issues"
+  },
   "keywords": [
     "dsh",
     "deepseek-harness",

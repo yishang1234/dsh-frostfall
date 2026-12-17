@@ -19,10 +19,10 @@
 
 装好 DSH 插件市场后，在「插件市场」里搜索 **雪落霜生** 或 **Frostfall** 即可一键安装。
 
-也可以从 GitHub 仓库安装（把 `<owner>` 换为实际地址）：
+也可以从 GitHub 仓库安装：
 
 ```bash
-dsh plugin --profile desktop add github:<owner>/dsh-frostfall
+dsh plugin --profile desktop add github:yishang1234/dsh-frostfall
 ```
 
 装完在 DSH 中重新加载页面，当前输入框会自动出现雪景；不需要 API Key，也没有额外配置。
